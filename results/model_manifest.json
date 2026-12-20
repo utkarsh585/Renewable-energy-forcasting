@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T15:41:25.532795+00:00",
+  "generated_at_utc": "2026-12-20T07:56:50.532315+00:00",
   "forecast_horizon_hours": 1,
   "selection_policy": {
     "primary_metric": "R2",
